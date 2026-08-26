@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+    <head>
+         <title> HTML FIRST TRY </title>
+         <meta charset=""UTF-8>
+         <meta name="viewport"
+         content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header> 
+            <center> <h1> Teste Web </h1> </center>
+        </header>
+        <main> 
+            <center> <h2>  Aqui você pode ver um maravilhoso github mal feito
+            <a href="https://github.com/LuisFelipe1612">
+        LinkDoGitHub Aqui</a> </h2> </center>
+        </main>
+        <footer>
+           <center> <h3> Essa pagina é apenas para aprendizado </h3> </center>
+        </footer>
+    </body>
+</html>
