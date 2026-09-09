@@ -1,0 +1,38 @@
+.pagina {
+    min-height: 5vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.card {
+    width: 100%;
+    max-width: 160pх;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-around;
+}
+.botao {
+    width: 35%;
+    max-width: 10pх;
+    background-color: #aca4f3;
+    padding: 2rem;
+    justify-content: center;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgb(0, 0, 0);
+    text-align: center;
+}
+h1 {
+    color: rgba(22, 4, 58, 0.884);
+    font-family: sans-serif;
+}
+h2 {
+    color:crimson
+}
+h3 {
+    color:rgba(76, 0, 130, 0)
+}
