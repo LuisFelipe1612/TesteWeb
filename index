@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+    <head>
+         <title> Web Teste HTML/CSS </title>
+         <meta charset=""UTF-8>
+         <meta name="viewport"
+         content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" href="style.css"
+         
+    </head>
+    <body>
+        <article class="pagina"> 
+            <header> 
+                <h1> Teste Web </h1>
+                <article class="pagina"> </article>
+            </header>
+            <main> 
+                <center> <h2>  Aqui você pode ver um maravilhoso github mal feito </center>
+                <article class="pagina"> </article>
+                <article class="card">
+                    <article class="botao"> <a href="https://github.com/LuisFelipe1612">
+                    LinkDoGitHub Aqui</a> </article> 
+                    <article class="botao"> <a href="https://www.linkedin.com/luísfeliperabelo"> Link do linkedin aqui </a> </article>
+                </article>
+            </main>
+            <footer>
+                <h3> Essa pagina é apenas para aprendizado </h3>
+            </footer>
+        </article>
+    </body>
+</html>
